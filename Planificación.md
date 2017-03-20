@@ -1,0 +1,4 @@
+# Planificación
+## Requisitos
+## Wireframes
+## Mockups
