@@ -18,7 +18,7 @@ Diseñar y construir un sitio web del CPSET Anzoátegui para proporcionar una ca
 * Maquetado: HTML, CSS y JavaScript
 * Preprocesador CSS: [Sass](https://sass-lang.com/)
 * Frontend Framework: [Bootstrap](http://getbootstrap.com/)
-* Automatizador de tareas: [Gulp.js](http://gulpjs.com/)
+* Automatizador de tareas: [Gulp](http://gulpjs.com/)
 * Gestor de dependencias: [Yarn](https://yarnpkg.com/en/)
 
 ## Timeline
