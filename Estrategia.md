@@ -37,7 +37,7 @@ Diseñar y construir un sitio web del CPSET Anzoátegui para proporcionar una ca
    * Misión
    * Visión
    * ¿Qué hacemos?
-* Ubicación
 * Proyectos
 * Nosotros
+* Ubicación
 * Contacto
