@@ -33,9 +33,14 @@ Diseñar y construir un sitio web del CPSET Anzoátegui para proporcionar una ca
 * Animaciones y efectos: 2 semanas
 
 ## Arquitectura
-* Reseña
-   * Misión
-   * Visión
+* Reseña:
+
+   * Misión: 
+Promover la universalización y democratización de la información y el conocimiento en la comunidad educativa,            mediante el uso de las Tecnologías de Información y  Comunicación Libres  (TICL) y    en la producción de soluciones educativas tecnológicas de enseñanza y aprendizaje, resaltando las características geohistóricoculturales del Estado Anzoátegui.
+
+
+   * Visión: 
+Contribuir con la formación integral del ciudadano,incorporando el uso de las TICL en el desarrollo de las actividades académicas y en la producción de soluciones educativas tecnológicas de enseñanza y aprendizaje a partir del enfoque geohistórico de nuestro Estado.
    * ¿Qué hacemos?
 * Proyectos
 * Nosotros
